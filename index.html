@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PMD Moguer – Programa Deportivo</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+        }
+
+        /* CABECERA PRINCIPAL */
+        header {
+            background-color: #1e88e5;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        header img {
+            width: 120px;
+            height: auto;
+            background: white;
+            padding: 8px;
+            border-radius: 10px;
+        }
+
+        header h1 {
+            margin: 15px 0 5px 0;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        header h2 {
+            margin: 0;
+            font-size: 16px;
+            font-weight: normal;
+        }
+
+        /* BOTÓN SOBRE MÍ */
+        .nav-sobre-mi {
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        .nav-sobre-mi a {
+            color: #1e88e5;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .nav-sobre-mi a:hover {
+            text-decoration: underline;
+        }
+
+        /* TEXTO INTRODUCTORIO */
+        .descripcion {
+            text-align: center;
+            padding: 20px;
+            font-size: 18px;
+            color: #333;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        /* TARJETAS DE SESIONES */
+        .contenedor-sesiones {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            padding: 30px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .sesion {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+            overflow: hidden;
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .sesion:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+        }
+
+        .sesion img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .sesion a {
+            display: block;
+            padding: 15px;
+            text-decoration: none;
+            color: #1e88e5;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #ddd;
+            font-size: 14px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="img/logo paco.png" alt="Logo PMD Moguer">
+        <h1>PMD Moguer</h1>
+        <h2>Deporte para todos, salud para Moguer</h2>
+    </header>
+
+    <!-- BOTÓN SOBRE MÍ FUERA DE LA CABECERA -->
+    <div class="nav-sobre-mi">
+        <a href="sobre-mi.html">Sobre mí</a>
+    </div>
+
+    <div class="descripcion">
+        <p>Aquí vamos a tener las 12 sesiones que tenemos disponibles.</p> 
+        <p>Puedes señalar la que quieras y verás lo que contiene cada una de ellas.</p>
+    </div>
+
+    <div class="contenedor-sesiones">
+        <div class="sesion">
+            <img src="img/sesion1.jpg" alt="Sesión 1">
+            <a href="sesion1.html">Control, Pase y Conducción</a>
+        </div>
+        <div class="sesion">
+            <img src="img/sesion2.jpg" alt="Sesión 2">
+            <a href="sesion2.html">Mejora Movilidad Piernas</a>
+        </div>
+        <div class="sesion">
+            <img src="img/sesion3.jpg" alt="Sesión 3">
+            <a href="sesion3.html">Floorball</a>
+        </div>
+        <div class="sesion">
+            <img src="img/sesion4.jpg" alt="Sesión 4">
+            <a href="sesion4.html">Mejora Movilidad Hombros</a>
+        </div>
+        <div class="sesion">
+            <img src="img/sesion5.jpg" alt="Sesión 5">
+            <a href="sesion5.html">Sesión de Finalización</a>
+        </div>
+        <div class="sesion">
+            <img src="img/sesion6.jpg" alt="Sesión 6">
+            <a href="sesion6.html">Sesión de Mimica</a>
+        </div>
+        <div class="sesion">
+            <img src="img/sesion7.jpg" alt="Sesión 7">
+            <a href="sesion7.html">Entrenamiento Porteros</a>
+        </div>
+        <div class="sesion">
+            <img src="img/sesion8.jpg" alt="Sesión 8">
+            <a href="sesion8.html">Mejora de Pases</a>
+        </div>
+        <div class="sesion">
+            <img src="img/sesion9.webp" alt="Sesión 9">
+            <a href="sesion9.html">Sesión Pre-Partido</a>
+        </div>
+        <div class="sesion">
+            <img src="img/sesion10.webp" alt="Sesión 10">
+            <a href="sesion10.html">Futbol Nivel Escolar</a>
+        </div>
+        <div class="sesion">
+            <img src="imagen-sesion11.png" alt="Sesión 11">
+            <a href="sesion11.html">Sesión 11</a>
+        </div>
+        <div class="sesion">
+            <img src="imagen-sesion12.png" alt="Sesión 12">
+            <a href="sesion12.html">Sesión 12</a>
+        </div>
+    </div>
+
+    <footer>
+        PMD Moguer – Proyecto deportivo 2026
+    </footer>
+
+</body>
+</html>
